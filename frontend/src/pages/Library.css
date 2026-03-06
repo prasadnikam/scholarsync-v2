@@ -1,0 +1,79 @@
+.library-page {
+    max-width: 1100px;
+}
+
+.doc-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 16px;
+}
+
+.doc-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    transition: var(--transition);
+    cursor: default;
+}
+
+.doc-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.doc-icon {
+    font-size: 1.6rem;
+}
+
+.doc-title {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.doc-meta {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+}
+
+.doc-error {
+    font-size: 0.75rem;
+    color: var(--error);
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.doc-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: auto;
+}
+
+.library-loading,
+.library-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 300px;
+    color: var(--text-secondary);
+}
+
+.empty-icon {
+    font-size: 3rem;
+}
+
+.library-empty h3 {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+}
+
+.library-empty p {
+    font-size: 0.875rem;
+}
