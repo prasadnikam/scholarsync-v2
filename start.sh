@@ -12,7 +12,7 @@ echo "🚀 Starting ScholarSync V2 Services in separate terminal windows..."
 osascript -e "tell application \"Terminal\" to do script \"cd '$BASE_DIR' && redis-server\""
 
 # 2. Start Django Backend
-osascript -e "tell application \"Terminal\" to do script \"cd '$BASE_DIR'/backend && source venv/bin/activate && python manage.py runserver\""
+osascript -e "tell application \"Terminal\" to do script \"cd '$BASE_DIR'/backend && source venv/bin/activate && python manage.py runserver 8001\""
 
 # 3. Start Celery Worker
 osascript -e "tell application \"Terminal\" to do script \"cd '$BASE_DIR'/backend && source venv/bin/activate && celery -A config worker -l info\""

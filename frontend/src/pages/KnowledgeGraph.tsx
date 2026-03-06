@@ -340,7 +340,7 @@ export default function KnowledgeGraph() {
 
             // Minimap
             if (showMinimap && cNodes.length > 0) {
-                drawMinimap(ctx, cNodes, w, h, z, pan, NODE_RADIUS, selectedLabel);
+                drawMinimap(ctx, cNodes, w, h, z, pan, selectedLabel);
             }
 
             animRef.current = requestAnimationFrame(draw);
@@ -356,7 +356,6 @@ export default function KnowledgeGraph() {
         h: number,
         z: number,
         pan: { x: number; y: number },
-        nodeR: number,
         selectedLabel?: string | null
     ) => {
         const mm = { x: w - 130, y: h - 100, w: 120, h: 90 };

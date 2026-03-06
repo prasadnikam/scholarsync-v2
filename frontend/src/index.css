@@ -40,21 +40,21 @@
 
 /* ── LIGHT THEME ── */
 body.light {
-  --bg-base: #f0f2f7;
+  --bg-base: #f9fafb;
   --bg-surface: #ffffff;
   --bg-card: #ffffff;
-  --bg-hover: #eef0f7;
-  --border: #dde1ee;
-  --border-light: #c4cadf;
+  --bg-hover: #f3f4f6;
+  --border: #e5e7eb;
+  --border-light: #d1d5db;
 
-  --accent: #5b4edd;
-  --accent-glow: rgba(91, 78, 221, 0.14);
-  --accent-2: #2aab98;
-  --accent-3: #e08c22;
+  --accent: #f59e0b;
+  --accent-glow: rgba(245, 158, 11, 0.12);
+  --accent-2: #42c4b0;
+  --accent-3: #f5a642;
 
-  --text-primary: #1a1d2e;
-  --text-secondary: #5a607a;
-  --text-muted: #9299b0;
+  --text-primary: #1f2937;
+  --text-secondary: #6b7280;
+  --text-muted: #9ca3af;
 
   --success: #10b981;
   --warning: #f59e0b;
